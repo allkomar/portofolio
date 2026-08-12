@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Komarudin, S.Kom - Full Stack Developer Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons (FontAwesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- CSS External -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container nav-inner">
+        <div class="logo">
+          <i class="fa-solid fa-code logo-icon"></i> Komarudin, S.Kom
+        </div>
+        <nav class="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#process">Process</a>
+          <a href="#activities">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <a href="#" class="btn-download"
+            ><i class="fa-solid fa-download"></i> Download CV</a
+          >
+          <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- HERO SECTION -->
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <i class="fa-solid fa-code"></i> Software Developer
+          </div>
+          <h1>
+            I build digital<br />experiences that<br /><span>matter.</span>
+          </h1>
+          <p class="bio">
+            Saya adalah seorang <strong>Full Stack Developer</strong> dengan
+            pengalaman lebih dari <strong>10 tahun</strong> di bidang
+            pengembangan software. Menguasai berbagai teknologi dari desktop,
+            web, hingga mobile. Berdedikasi menciptakan solusi yang inovatif dan
+            efisien.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary"
+              >View My Work <i class="fa-solid fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-secondary"
+              >Let's Talk <i class="fa-regular fa-message"></i
+            ></a>
+          </div>
+
+          <div class="social-icons">
+            <a href="https://wa.me/6285849514146" target="_blank"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+            <a href="mailto:komaruddin.skom@gmail.com"
+              ><i class="fa-regular fa-envelope"></i
+            ></a>
+            <a href="https://instagram.com/allkomar" target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-image-wrapper">
+            <div class="hero-glow"></div>
+            <div class="hero-img">
+              <img src="assets/images/profile.png" alt="Komarudin, S.Kom" />
+            </div>
+
+            <div class="stats-bar">
+              <div class="stat-item">
+                <h3>10+</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-item">
+                <h3>20+</h3>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat-item">
+                <h3>95%</h3>
+                <p>Client Satisfaction</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT & SKILLS -->
+      <section id="about" class="two-col-grid">
+        <div class="card-box">
+          <div class="card-title">
+            <i class="fa-regular fa-user"></i> About Me
+          </div>
+          <p style="color: var(--text-muted); margin-bottom: 20px">
+            Saya adalah full-stack developer dengan keahlian pada aplikasi
+            desktop, web responsif, dan mobile (Android/iOS). Saya senang
+            memecahkan masalah rumit.
+          </p>
+
+          <div class="about-info">
+            <div class="info-item">
+              <i class="fa-regular fa-user"></i>
+              <div>
+                <strong>Name</strong>
+                <p>Komarudin, S.Kom</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location</strong>
+                <p>Kubu Raya, Kalimantan Barat</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-regular fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <p>komaruddin.skom@gmail.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-regular fa-circle-check"></i>
+              <div>
+                <strong>Availability</strong>
+                <p>Open to Work</p>
+              </div>
+            </div>
+          </div>
+          <a
+            href="#contact"
+            class="btn-secondary"
+            style="margin-top: 20px; display: inline-block"
+            >More About Me <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+
+        <div class="card-box" id="skills">
+          <div class="card-title">
+            <i class="fa-solid fa-code"></i> My Expertise
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>JavaScript / TypeScript</span><span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>Golang / PHP (Laravel, CI4)</span><span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>C# / VB.NET / Devexpress</span><span>85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>Flutter / Kotlin (Mobile)</span><span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 80%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>Database (MSSQL, MySQL, PostgreSQL, Oracle)</span
+              ><span>75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 75%"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-header">
+              <span>Windows / Linux Server</span><span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects">
+        <div class="card-title" style="margin-bottom: 20px">
+          <i class="fa-solid fa-layer-group"></i> Selected Work
+        </div>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/1.png" alt="HRIS Mobile" />
+            </div>
+            <div class="project-content">
+              <h3>HRIS Mobile (Android & iOS)</h3>
+              <p>Sistem manajemen SDM yang responsif di smartphone.</p>
+              <div class="tech-stack">
+                <span>Flutter</span><span>Laravel</span><span>MySQL</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/2.png" alt="OPAL" />
+            </div>
+            <div class="project-content">
+              <h3>OPAL (Web, Android, iOS)</h3>
+              <p>Aplikasi multi-platform layanan operasional modern.</p>
+              <div class="tech-stack">
+                <span>PHP</span><span>Kotlin</span><span>PostgreSQL</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/3.png" alt="HRIS Desktop" />
+            </div>
+            <div class="project-content">
+              <h3>HRIS Desktop (C# / VB.NET)</h3>
+              <p>UI canggih untuk manajemen HR dengan Devexpress.</p>
+              <div class="tech-stack">
+                <span>C#</span><span>VB.NET</span><span>MSSQL</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/4.png" alt="Sistem SIMAKDA" />
+            </div>
+            <div class="project-content">
+              <h3>Sistem SIMAKDA (Foxpro)</h3>
+              <p>Legacy system pengelolaan administrasi daerah.</p>
+              <div class="tech-stack">
+                <span>Foxpro</span><span>Windows Server</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/5.png" alt="Manifest Mobile" />
+            </div>
+            <div class="project-content">
+              <h3>Manifest Mobile</h3>
+              <p>
+                Aplikasi mobile untuk manajemen manifest dan tracking pengiriman
+                barang secara real-time.
+              </p>
+              <div class="tech-stack">
+                <span>Flutter</span><span>Firebase</span><span>Node.js</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-img">
+              <img src="assets/images/work/6.jpg" alt="Manifest Web" />
+            </div>
+            <div class="project-content">
+              <h3>HRIS Multi Platform</h3>
+              <p>
+                HRIS Multi Platform untuk akses Admin dan Manager, memudahkan
+                pengelolaan data karyawan dan laporan.
+              </p>
+              <div class="tech-stack">
+                <span>Laravel</span><span>React</span><span>PostgreSQL</span>
+              </div>
+              <button class="btn-demo" onclick="showDemoAlert()">
+                <i class="fa-solid fa-play"></i> Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WORK PROCESS -->
+      <section id="process">
+        <div class="card-title">
+          <i class="fa-regular fa-clock"></i> My Work Process
+        </div>
+        <div class="process-grid">
+          <div class="process-step">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h4>Discover</h4>
+            <p>Understanding goals, requirements, project scope</p>
+          </div>
+          <div class="process-step">
+            <i class="fa-regular fa-file-lines"></i>
+            <h4>Plan</h4>
+            <p>Planning architecture, tech stack & roadmap</p>
+          </div>
+          <div class="process-step">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h4>Design</h4>
+            <p>Creating wireframes and beautiful UX/UI</p>
+          </div>
+          <div class="process-step">
+            <i class="fa-solid fa-code"></i>
+            <h4>Develop</h4>
+            <p>Writing clean code with best practices</p>
+          </div>
+          <div class="process-step">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h4>Test</h4>
+            <p>Testing for bugs, performance & security</p>
+          </div>
+          <div class="process-step">
+            <i class="fa-solid fa-rocket"></i>
+            <h4>Deploy</h4>
+            <p>Deploying to production ensuring smooth launch</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- KEAHLIAN -->
+      <section id="skills-section">
+        <div class="card-title" style="margin-bottom: 30px">
+          <i class="fa-solid fa-microchip"></i> Technical Skills
+        </div>
+
+        <div class="skills-container">
+          <!-- Backend -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <i class="fa-solid fa-server"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"
+                ><i class="fa-brands fa-php"></i> PHP (Laravel)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-php"></i> PHP (CodeIgniter)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-golang"></i> Go (Golang)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-c"></i> C# (.NET Core)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-c"></i> C# (ASP.NET)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-code"></i> VB.NET</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-node-js"></i> Node.js</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-kotlin"></i> Kotlin (Ktor)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-python"></i> Python (Django)</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-python"></i> Python (Flask)</span
+              >
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <i class="fa-solid fa-paintbrush"></i>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"
+                ><i class="fa-solid fa-mobile-screen-button"></i> Flutter</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-html5"></i> HTML5</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-css3-alt"></i> CSS3</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-js"></i> JavaScript</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-wind"></i> Tailwind CSS</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-bootstrap"></i> Bootstrap</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-js"></i> jQuery</span
+              >
+            </div>
+          </div>
+
+          <!-- Web Server -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <i class="fa-solid fa-globe"></i>
+              <h3>Web Server</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"
+                ><i class="fa-solid fa-server"></i> Apache</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-cloud"></i> Nginx</span
+              >
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <i class="fa-solid fa-database"></i>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"
+                ><i class="fa-solid fa-database"></i> Oracle</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-database"></i> MySQL</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-database"></i> MSSQL</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-database"></i> PostgreSQL</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-database"></i> SQLite</span
+              >
+            </div>
+          </div>
+
+          <!-- Lainnya -->
+          <div class="skill-category">
+            <div class="skill-category-header">
+              <i class="fa-solid fa-toolbox"></i>
+              <h3>Lainnya</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag"
+                ><i class="fa-brands fa-docker"></i> Docker</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-cloud"></i> minIO</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-memory"></i> Redis</span
+              >
+              <span class="skill-tag"><i class="fa-solid fa-key"></i> JWT</span>
+              <span class="skill-tag"
+                ><i class="fa-solid fa-shield"></i> CORS</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-code-branch"></i> REST API</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-code-branch"></i> GraphQL</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-shield-virus"></i> clamAV</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-brands fa-github"></i> GitHub</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-network-wired"></i> Cloudflared</span
+              >
+              <span class="skill-tag"
+                ><i class="fa-solid fa-fire"></i> Firebase</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section>
+        <div class="card-title">
+          <i class="fa-regular fa-comments"></i> What Clients Say
+        </div>
+
+        <div class="testimonial-full-wrapper">
+          <button class="nav-btn-full prev-btn" onclick="moveTestimonial(-1)">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="testimonial-wrapper-full">
+            <div class="testimonial-card active">
+              <img src="assets/images/kamarul.jpg" alt="Client" />
+              <div class="testi-content">
+                <p>
+                  "ia adalah developer luar biasa! Dia mengirimkan project kami
+                  tepat waktu dengan kode yang bersih. Sangat direkomendasikan!"
+                </p>
+                <h4>— Hasan Raza</h4>
+                <span>Project Manager</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <img src="assets/images/reni.jpg" alt="Client" />
+              <div class="testi-content">
+                <p>
+                  "Sangat profesional. Kami butuh aplikasi mobile dalam waktu
+                  singkat, dan dia berhasil membantu kami tepat waktu."
+                </p>
+                <h4>— Reni Amalia</h4>
+                <span>HR General Manager</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <img src="assets/images/marjoni.jpg" alt="Client" />
+              <div class="testi-content">
+                <p>
+                  "Penguasaan teknologinya sangat luas. Dari backend sampai
+                  frontend, semuanya handle sendiri dengan rapi. Top!"
+                </p>
+                <h4>— Budi Santoso</h4>
+                <span>Founder</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <img src="assets/images/heny.jpg" alt="Client" />
+              <div class="testi-content">
+                <p>
+                  "Kami sangat puas dengan hasil aplikasi desktop HRIS-nya.
+                  Fiturnya lengkap dan performanya sangat cepat."
+                </p>
+                <h4>— Ratna Dewi</h4>
+                <span>HR Manager</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <img src="assets/images/abdul.jpg" alt="Client" />
+              <div class="testi-content">
+                <p>
+                  "Komunikasi selama pengerjaan sangat lancar. Revisi cepat
+                  dikerjakan dan hasilnya melebihi ekspektasi kami."
+                </p>
+                <h4>— Andi Pratama</h4>
+                <span>Project Manager</span>
+              </div>
+            </div>
+          </div>
+
+          <button class="nav-btn-full next-btn" onclick="moveTestimonial(1)">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="testimonial-dots">
+          <span class="dot active" onclick="currentTestimonial(0)"></span>
+          <span class="dot" onclick="currentTestimonial(1)"></span>
+          <span class="dot" onclick="currentTestimonial(2)"></span>
+          <span class="dot" onclick="currentTestimonial(3)"></span>
+          <span class="dot" onclick="currentTestimonial(4)"></span>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="activities">
+        <div class="card-title">
+          <i class="fa-regular fa-images"></i> My Activities & Gallery
+        </div>
+        <p style="color: var(--text-muted); margin-bottom: 30px">
+          Dokumentasi kegiatan pengembangan, workshop, atau hasil karya terbaru.
+          Klik pada gambar untuk melihat detail.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item" data-index="0">
+            <img
+              src="assets/images/fsl/1.jpeg"
+              alt="PT. Fajar Saudara Lestari"
+            />
+            <div class="gallery-overlay">
+              <span>Implementasi HRIS Pada PT. Fajar Saudara Lestari</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="1">
+            <img
+              src="assets/images/msl/1.jpeg"
+              alt="PT. Mitra Saudara Lestari"
+            />
+            <div class="gallery-overlay">
+              <span>Implementasi HRIS pada PT. Mitra Saudara Lestari</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="2">
+            <img
+              src="assets/images/ksk/1.jpeg"
+              alt="PT. Kalimantan Sawit Kusuma"
+            />
+            <div class="gallery-overlay">
+              <span>Implementasi HRIS Pada PT. Kalimantan Sawit Kusuma</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="3">
+            <img src="assets/images/fak/1.jpeg" alt="HRIS FAK" />
+            <div class="gallery-overlay">
+              <span>Implementasi HRIS pada PT. Agro Mandiri Terindak</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="4">
+            <img src="assets/images/meeting/1.jpeg" alt="Meeting" />
+            <div class="gallery-overlay">
+              <span>Meeting Persiapan Penerapan HRIS Mobile</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-index="5">
+            <img
+              src="assets/images/simakda/1.jpg"
+              alt="SIMAKDA Implementation"
+            />
+            <div class="gallery-overlay">
+              <span>Serah Terima dan Implementasi SIMAKDA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact-grid">
+        <div
+          class="card-box"
+          style="display: flex; flex-direction: column; justify-content: center"
+        >
+          <h2 style="margin-bottom: 15px">Let's Build Something Great</h2>
+          <p style="color: var(--text-muted); margin-bottom: 30px">
+            Have a project in mind or want to collaborate? I'd love to hear from
+            you.
+          </p>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fa-regular fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <p>komaruddin.skom@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <p>+62858-4951-4146</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location</strong>
+                <p>Kubu Raya, Kalimantan Barat</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-regular fa-circle-check"></i>
+              <div>
+                <strong>Availability</strong>
+                <p>Open to new opportunities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIDEO SLIDER -->
+        <div class="card-box video-slider-wrapper">
+          <div class="card-title" style="margin-bottom: 15px">
+            <i class="fa-solid fa-video"></i> Project Showcase
+          </div>
+
+          <div class="video-slider-container">
+            <div class="video-slider" id="videoSlider">
+              <!-- Video 1 -->
+              <div class="video-slide active">
+                <div class="video-wrapper">
+                  <video controls poster="assets/images/1.jpg">
+                    <source src="assets/video/1.mp4" type="video/mp4" />
+                    <!-- Fallback ke YouTube jika video tidak ditemukan -->
+                    <div class="video-fallback">
+                      <i class="fa-solid fa-play-circle"></i>
+                      <p>Video tidak ditemukan</p>
+                      <a href="#" target="_blank">Tonton di YouTube</a>
+                    </div>
+                  </video>
+                </div>
+                <div class="video-caption">
+                  <h4>HRIS Mobile App Demo</h4>
+                  <p>Demo aplikasi HRIS Mobile untuk manajemen SDM</p>
+                </div>
+              </div>
+
+              <!-- Video 2 -->
+              <div class="video-slide">
+                <div class="video-wrapper">
+                  <video controls poster="assets/images/2.jpg">
+                    <source src="assets/video/2.mp4" type="video/mp4" />
+                    <div class="video-fallback">
+                      <i class="fa-solid fa-play-circle"></i>
+                      <p>Video tidak ditemukan</p>
+                      <a href="#" target="_blank">Tonton di YouTube</a>
+                    </div>
+                  </video>
+                </div>
+                <div class="video-caption">
+                  <h4>HRIS Platform Overview</h4>
+                  <p>Tour fitur HRIS multi-platform</p>
+                </div>
+              </div>
+
+              <!-- Video 3 -->
+              <div class="video-slide">
+                <div class="video-wrapper">
+                  <video controls poster="assets/images/3.jpg">
+                    <source src="assets/video/3.mp4" type="video/mp4" />
+                    <div class="video-fallback">
+                      <i class="fa-solid fa-play-circle"></i>
+                      <p>Video tidak ditemukan</p>
+                      <a href="#" target="_blank">Tonton di YouTube</a>
+                    </div>
+                  </video>
+                </div>
+                <div class="video-caption">
+                  <h4>HRIS System Demo</h4>
+                  <p>Demo penggunaan Aplikasi Mobile HRIS Karyawan</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tombol Navigasi -->
+            <button class="video-nav-btn prev-video" onclick="moveVideo(-1)">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="video-nav-btn next-video" onclick="moveVideo(1)">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+
+          <!-- Indikator Dots -->
+          <div class="video-dots" id="videoDots">
+            <span class="video-dot active" onclick="currentVideo(0)"></span>
+            <span class="video-dot" onclick="currentVideo(1)"></span>
+            <span class="video-dot" onclick="currentVideo(2)"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="container">
+      <div class="footer-logo-wrap">
+        <i
+          class="fa-solid fa-code"
+          style="font-size: 1.5rem; color: var(--accent-cyan)"
+        ></i>
+        <span class="footer-logo-text">Komarudin, S.Kom</span>
+      </div>
+      <div class="footer-copyright">
+        &copy; 2024 Komarudin, S.Kom. All rights reserved.
+      </div>
+      <div class="footer-right-wrap">
+        <div class="footer-nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#activities">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button
+          class="scroll-top-btn"
+          onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        >
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </footer>
+
+    <!-- MODAL GALLERY -->
+    <div class="modal-gallery" id="modalGallery">
+      <div class="modal-overlay" onclick="closeModal()"></div>
+      <div class="modal-container">
+        <button class="modal-close" onclick="closeModal()">
+          <i class="fa-solid fa-times"></i>
+        </button>
+
+        <div class="modal-content">
+          <div class="modal-image-wrapper">
+            <img
+              src="assets/images/gallery-coding.jpg"
+              alt="Implementasi HRIS pada PT. Fajar Saudara Lestari"
+              id="modalImage"
+            />
+          </div>
+
+          <div class="modal-info">
+            <h2 id="modalTitle">
+              Implementasi HRIS pada PT. Fajar Saudara Lestari
+            </h2>
+            <p id="modalDescription">
+              Sesi implementasi dan pelatihan penggunaan HRIS untuk tim SDM PT.
+              Fajar Saudara Lestari, termasuk pengaturan modul, manajemen data
+              karyawan, dan pelaporan.
+            </p>
+
+            <div class="modal-meta">
+              <div class="modal-meta-item">
+                <i class="fa-regular fa-calendar"></i>
+                <span id="modalDate">15 Januari 2024</span>
+              </div>
+              <div class="modal-meta-item">
+                <i class="fa-regular fa-clock"></i>
+                <span id="modalDuration">3 Jam</span>
+              </div>
+              <div class="modal-meta-item">
+                <i class="fa-solid fa-users"></i>
+                <span id="modalParticipants">5 Peserta</span>
+              </div>
+            </div>
+
+            <div class="modal-tech-tags" id="modalTags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+            </div>
+
+            <button class="modal-btn" onclick="closeModal()">
+              <i class="fa-regular fa-circle-check"></i> Selesai
+            </button>
+          </div>
+
+          <!-- EXTRA GALLERY: 5 Gambar Tambahan -->
+          <div class="modal-extra-gallery" id="modalExtraGallery">
+            <h4
+              style="
+                color: var(--text-muted);
+                margin-bottom: 12px;
+                font-size: 0.9rem;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+              "
+            >
+              <i class="fa-regular fa-images"></i> Galeri Lainnya
+            </h4>
+            <div class="extra-gallery-grid" id="extraGalleryGrid">
+              <!-- Akan di-generate oleh JavaScript -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol Navigasi Gambar -->
+        <div class="modal-nav">
+          <button class="modal-nav-btn prev-image" onclick="changeImage(-1)">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="modal-nav-btn next-image" onclick="changeImage(1)">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Indikator Gambar -->
+        <div class="modal-dots" id="modalDots"></div>
+      </div>
+    </div>
+
+    <!-- JavaScript External -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
