@@ -9,8 +9,10 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
     <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
     <!-- Icons (FontAwesome) -->
@@ -26,6 +28,36 @@
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
+    <div class="bgfx" aria-hidden="true">
+      <div class="bgfx-grid"></div>
+      <div class="bgfx-glow bgfx-glow-a"></div>
+      <div class="bgfx-glow bgfx-glow-b"></div>
+      <svg class="bgfx-lines" viewBox="0 0 1200 800" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bgfxLineG" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#2585ff;stop-opacity:0.55"/>
+            <stop offset="100%" style="stop-color:#45d6e8;stop-opacity:0.15"/>
+          </linearGradient>
+        </defs>
+        <path d="M80 120 L260 220 L420 160 L620 260 L860 180 L1120 260" fill="none" stroke="url(#bgfxLineG)" stroke-width="1.2"/>
+        <path d="M120 620 L320 520 L520 600 L760 500 L980 560 L1140 460" fill="none" stroke="url(#bgfxLineG)" stroke-width="1.2"/>
+        <path d="M260 220 L320 520" fill="none" stroke="rgba(69,214,232,0.18)" stroke-width="1"/>
+        <path d="M620 260 L760 500" fill="none" stroke="rgba(69,214,232,0.18)" stroke-width="1"/>
+        <path d="M860 180 L980 560" fill="none" stroke="rgba(69,214,232,0.14)" stroke-width="1"/>
+        <circle cx="260" cy="220" r="3" fill="#45d6e8" opacity="0.8"/>
+        <circle cx="620" cy="260" r="3" fill="#2585ff" opacity="0.8"/>
+        <circle cx="860" cy="180" r="3" fill="#27df9a" opacity="0.8"/>
+        <circle cx="320" cy="520" r="3" fill="#45d6e8" opacity="0.8"/>
+        <circle cx="760" cy="500" r="3" fill="#2585ff" opacity="0.8"/>
+        <circle cx="980" cy="560" r="3" fill="#27df9a" opacity="0.8"/>
+      </svg>
+      <div class="bgfx-node" style="left:8%;top:18%;"></div>
+      <div class="bgfx-node cyan" style="left:22%;top:30%;animation-delay:1s"></div>
+      <div class="bgfx-node green" style="left:72%;top:22%;animation-delay:.5s"></div>
+      <div class="bgfx-node" style="left:84%;top:62%;animation-delay:1.6s"></div>
+      <div class="bgfx-node cyan" style="left:62%;top:68%;animation-delay:2.1s"></div>
+      <div class="bgfx-node green" style="left:18%;top:72%;animation-delay:1.2s"></div>
+    </div>
     <!-- HEADER -->
     <header>
       <div class="container nav-inner">
@@ -45,8 +77,12 @@
           <a href="#" class="btn-download"
             ><i class="fa-solid fa-download"></i> Download CV</a
           >
-          <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
-            <i class="fa-solid fa-moon"></i>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti ke mode gelap" aria-pressed="false" title="Ganti tema">
+            <span class="track" aria-hidden="true"><span class="knob">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.55 1.55M17.55 17.55l1.55 1.55M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.55-1.55M17.55 6.45l1.55-1.55" stroke-linecap="round"/></svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.5 3.5a7.5 7.5 0 1 0 6 11.6 6.5 6.5 0 0 1-6-11.6Z" stroke-linejoin="round"/></svg>
+            </span></span>
+            <span class="theme-toggle-text" id="themeToggleText">Dark</span>
           </button>
         </div>
       </div>
@@ -89,6 +125,34 @@
             <a href="https://instagram.com/allkomar" target="_blank"
               ><i class="fa-brands fa-instagram"></i
             ></a>
+          </div>
+
+          <div class="store-block" aria-label="Aplikasi Mobile HRIS">
+            <p class="store-title">Temukan Aplikasi Mobile HRIS yang pernah saya buat</p>
+            <div class="store-row">
+              <a class="store-btn" href="https://play.google.com/store/search?q=HRIS%20Mobile%20FKKG&amp;c=apps&amp;hl=id" target="_blank" rel="noopener noreferrer" aria-label="Buka HRIS Mobile di Google Play">
+                <svg viewBox="0 0 512 512" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                  <path fill="#34A853" d="M45.2 33.6c-3.7 5.2-5.8 11.8-5.8 20.2v404.4c0 8.4 2.1 15 5.8 20.2l2.2 2.1 226.6-226.6v-5.3L47.4 31.5l-2.2 2.1z"/>
+                  <path fill="#FBBC04" d="M349.4 324.3 273.9 248.8v-5.3l75.5-75.5 1.7 1 89.5 50.8c25.6 14.5 25.6 38.3 0 52.8l-89.5 50.8-1.7.9z"/>
+                  <path fill="#EA4335" d="M351.1 323.4 273.9 246.1 45.2 474.8c8.4 8.9 22.3 10 38 1.1l267.9-152.5"/>
+                  <path fill="#4285F4" d="M45.2 33.6C36.8 42.5 35.2 56 45.2 66.2l228.7 228.7 77.2-77.2L83.2 32.5c-15.7-8.9-29.6-7.8-38 1.1z"/>
+                </svg>
+                <span class="store-text">
+                  <span class="store-small">Temukan di</span>
+                  <span class="store-big">Google Play</span>
+                </span>
+              </a>
+              <a class="store-btn" href="#" id="appStoreLink" aria-label="App Store (segera hadir)">
+                <svg viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                  <path d="M16.37 12.1c-.01-2.13 1.74-3.15 1.82-3.2-1-1.46-2.55-1.66-3.1-1.68-1.3-.14-2.56.78-3.22.78-.68 0-1.7-.77-2.8-.75-1.42.02-2.75.85-3.48 2.13-1.5 2.6-.38 6.42 1.05 8.52.71 1.01 1.54 2.14 2.63 2.1 1.06-.05 1.46-.68 2.74-.68 1.27 0 1.64.68 2.75.65 1.14-.02 1.86-1.02 2.54-2.04.81-1.15 1.14-2.28 1.15-2.34-.03-.01-2.2-.83-2.22-3.37Z"/>
+                  <path d="M14.28 5.86c.58-.72.97-1.7.86-2.7-.84.04-1.89.58-2.5 1.28-.54.63-1.02 1.66-.89 2.63.95.06 1.93-.49 2.53-1.21Z"/>
+                </svg>
+                <span class="store-text">
+                  <span class="store-small">Download on the</span>
+                  <span class="store-big">App Store</span>
+                </span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -329,6 +393,113 @@
               <button class="btn-demo" onclick="showDemoAlert()">
                 <i class="fa-solid fa-play"></i> Demo
               </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE / TIMELINE -->
+      <section id="experience">
+        <div class="card-title">
+          <i class="fa-solid fa-briefcase"></i> Work Experience
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">PT. Kalimantan Sawit Kusuma</h3>
+                  <p class="timeline-role">Jabatan HEAD / Asistant - <span class="role-badge">Full Stack Developer</span></p>
+                </div>
+                <span class="timeline-period">2022 - Sekarang</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Pembuatan Aplikasi HRIS Berbasis Desktop, WEB dan Mobile</li>
+                <li>Pembuatan Aplikasi Attendance Management</li>
+                <li>Pembuatan Aplikasi Ticket Monitoring</li>
+                <li>Pembuatan Aplikasi Inventory</li>
+                <li>Pembuatan Aplikasi Kasir</li>
+                <li>Pengembangan Aplikasi Accounting &amp; Finance</li>
+                <li>Pengelolaan Database Administrator (Oracle)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">PT. Pancamanah Utama</h3>
+                  <p class="timeline-role">Jabatan Terakhir Staff - <span class="role-badge">Full Stack Developer</span></p>
+                </div>
+                <span class="timeline-period">2016 - 2022</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Pembuatan System HRIS Berbasis Desktop</li>
+                <li>Pengembangan Aplikasi Kasir dan Inventory</li>
+                <li>Pembuatan Website Attendance Management yang terintegrasi langsung dengan program HRIS</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">Freelance</h3>
+                  <p class="timeline-role"><span class="role-badge">Full Stack Developer</span></p>
+                </div>
+                <span class="timeline-period">Freelance</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Dibeberapa perusahaan Perbankan, Ekspedisi, coffee shop dan toko sembako dalam pembuatan aplikasi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <div class="card-title">
+          <i class="fa-solid fa-graduation-cap"></i> Education
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">UNIVERSITAS TERBUKA</h3>
+                  <p class="timeline-role">Magister Manajemen</p>
+                </div>
+                <span class="timeline-period">2025 - Sekarang</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">STMIK PONTIANAK</h3>
+                  <p class="timeline-role">Jurusan Rekayasa Perangkat Lunak (RPL)</p>
+                </div>
+                <span class="timeline-period">2012 - 2015</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-card card-box">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-company">SMKN 7 PONTIANAK</h3>
+                  <p class="timeline-role">Jurusan Rekayasa Perangkat Lunak (RPL)</p>
+                </div>
+                <span class="timeline-period">2009 - 2012</span>
+              </div>
             </div>
           </div>
         </div>
@@ -924,6 +1095,7 @@
       </div>
     </div>
 
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
     <!-- JavaScript External -->
     <script src="assets/js/script.js"></script>
   </body>

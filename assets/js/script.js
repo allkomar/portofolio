@@ -1,24 +1,29 @@
-/* --- THEME TOGGLE --- */
+/* --- THEME TOGGLE (switch) --- */
 const themeToggle = document.getElementById("themeToggle");
 const body = document.body;
-const icon = themeToggle.querySelector("i");
+const themeToggleText = document.getElementById("themeToggleText");
 
-const currentTheme = localStorage.getItem("theme");
-if (currentTheme === "light") {
-  body.classList.add("light-mode");
-  icon.className = "fa-solid fa-sun";
+function applyTheme(theme, persist) {
+  const isLight = theme === "light";
+  body.classList.toggle("light-mode", isLight);
+  if (themeToggle) {
+    themeToggle.setAttribute("aria-pressed", String(isLight));
+    themeToggle.setAttribute("aria-label", isLight ? "Ganti ke mode gelap" : "Ganti ke mode terang");
+    themeToggle.setAttribute("title", isLight ? "Ganti ke mode gelap" : "Ganti ke mode terang");
+  }
+  if (themeToggleText) themeToggleText.textContent = isLight ? "Light" : "Dark";
+  if (persist) localStorage.setItem("theme", theme);
 }
 
-themeToggle.addEventListener("click", () => {
-  body.classList.toggle("light-mode");
-  if (body.classList.contains("light-mode")) {
-    icon.className = "fa-solid fa-sun";
-    localStorage.setItem("theme", "light");
-  } else {
-    icon.className = "fa-solid fa-moon";
-    localStorage.setItem("theme", "dark");
-  }
-});
+const savedTheme = localStorage.getItem("theme");
+applyTheme(savedTheme === "light" ? "light" : "dark", false);
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const next = body.classList.contains("light-mode") ? "dark" : "light";
+    applyTheme(next, true);
+  });
+}
 
 /* --- TESTIMONIAL CAROUSEL LOGIC --- */
 let currentSlide = 0;
@@ -58,6 +63,62 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
     this.classList.add("active");
   });
 });
+
+/* --- APP STORE PLACEHOLDER (Toast, match landingpagehris) --- */
+const appStoreLink = document.getElementById("appStoreLink");
+if (appStoreLink) {
+  appStoreLink.addEventListener("click", (e) => {
+    e.preventDefault();
+    const msg = "Aplikasi HRIS Mobile untuk App Store segera hadir. Nantikan ya.";
+    let toast = document.getElementById("toast");
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.id = "toast";
+      toast.className = "toast";
+      toast.setAttribute("role", "status");
+      toast.setAttribute("aria-live", "polite");
+      toast.setAttribute("aria-atomic", "true");
+      document.body.appendChild(toast);
+    }
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+  });
+}
+
+/* --- SCROLL REVEAL (fast) --- */
+(function () {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const targets = Array.from(
+    document.querySelectorAll(
+      ".card-box, .project-card, .process-step, .skill-category, .gallery-item, .video-slider-wrapper, .contact-grid .card-box, .testimonial-full-wrapper, .timeline-item"
+    )
+  );
+
+  targets.forEach((el) => {
+    el.classList.add("reveal");
+  });
+
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    targets.forEach((el) => el.classList.add("show"));
+    return;
+  }
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+          io.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.01, rootMargin: "0px 0px 12% 0px" }
+  );
+
+  targets.forEach((el) => io.observe(el));
+})();
 
 /* ============================================================
    MODAL GALLERY
