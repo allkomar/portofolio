@@ -1974,31 +1974,27 @@ body.light-mode .video-nav-btn:hover {
 
 /* Mobile */
 @media (max-width: 768px) {
-  /* HEADER FIX - Download CV hilang */
   .nav-links {
     display: none;
   }
 
   .nav-inner {
-    gap: 6px;
-  }
-
-  .hero {
-    padding-top: 180px;
+    gap: 10px;
+    flex-wrap: nowrap;
   }
 
   .logo {
-    font-size: 0.8rem;
-    gap: 4px;
-    flex-shrink: 0;
+    font-size: 0.82rem;
+    gap: 6px;
+    min-width: 0;
   }
 
   .logo-icon {
-    font-size: 0.85rem;
+    font-size: 0.9rem;
   }
 
   .header-actions {
-    gap: 6px;
+    gap: 8px;
     flex-shrink: 0;
   }
 
@@ -2007,14 +2003,30 @@ body.light-mode .video-nav-btn:hover {
   }
 
   .theme-toggle {
-    width: 30px;
-    height: 30px;
-    font-size: 0.75rem;
+    padding: 5px 8px 5px 6px;
+    gap: 6px;
+    font-size: 0.72rem;
+  }
+  .theme-toggle .track {
+    width: 38px;
+    height: 22px;
+    padding: 2px;
+  }
+  .theme-toggle .knob {
+    width: 18px;
+    height: 18px;
+  }
+  body.light-mode .theme-toggle .knob {
+    transform: translateX(16px);
+  }
+  .theme-toggle .knob svg {
+    width: 11px;
+    height: 11px;
   }
 
   /* HERO */
   .hero {
-    padding: 30px 0 70px;
+    padding: 170px 0 70px;
   }
   .hero-left h1 {
     font-size: 2rem;
